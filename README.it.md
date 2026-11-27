@@ -18,7 +18,7 @@ Controlla i replay, componi inquadrature, modifica i keyframe ed esporta video d
 </div>
 
 > [!NOTE]
-> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché la revisione non è conclusa, i link a Modrinth in questa pagina potrebbero non funzionare. Il server MCP è già disponibile nelle [release](https://github.com/Jepez00/FlashbackMCP/releases/latest).
+> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per Minecraft 26.x dalla cartella [`mod`](mod) di questo repository: [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
 
 Flashback MCP collega un assistente AI a [Flashback](https://modrinth.com/mod/flashback), l'editor di replay di Minecraft. Descrivi l'inquadratura che vuoi ottenere, controlla la timeline insieme all'assistente, visualizza le anteprime e trasforma un replay in un video grazie a **22 strumenti** accessibili tramite il Model Context Protocol.
 
