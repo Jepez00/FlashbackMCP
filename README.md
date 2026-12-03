@@ -18,7 +18,7 @@ Control replay playback, compose camera shots, edit keyframes and export videos 
 </div>
 
 > [!NOTE]
-> **The Flashback MCP mod is currently awaiting approval on Modrinth.** Until it is approved, you can temporarily download the mod for Minecraft 26.x from the [`mod`](mod) folder of this repository: [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). The Modrinth links on this page may not work until the review is complete.
+> **The Flashback MCP mod is currently awaiting approval on Modrinth.** Until it is approved, you can temporarily download the mod for every supported Minecraft version from the [`mod`](mod) folder of this repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). The Modrinth links on this page may not work until the review is complete.
 
 Flashback MCP connects an AI assistant to [Flashback](https://modrinth.com/mod/flashback), the Minecraft replay editor. Describe the shot you want, inspect the timeline together, preview frames and turn a replay into a finished video using **22 tools** exposed through the Model Context Protocol.
 
@@ -191,6 +191,7 @@ flashback-mcp-server.mjs  Ready-to-use standalone server
 mcp-server/server.mjs    Source server
 mcp-server/tools.json    Full catalog and schemas for all 22 tools
 scripts/                 Standalone build script
+mod/                     Mod JARs, temporarily, until the Modrinth review is complete
 README.md                English guide
 README.it.md             Guida in italiano
 ```
