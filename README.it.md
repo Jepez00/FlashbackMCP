@@ -18,7 +18,7 @@ Controlla i replay, componi inquadrature, modifica i keyframe ed esporta video d
 </div>
 
 > [!NOTE]
-> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per Minecraft 26.x dalla cartella [`mod`](mod) di questo repository: [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
+> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per tutte le versioni di Minecraft supportate dalla cartella [`mod`](mod) di questo repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
 
 Flashback MCP collega un assistente AI a [Flashback](https://modrinth.com/mod/flashback), l'editor di replay di Minecraft. Descrivi l'inquadratura che vuoi ottenere, controlla la timeline insieme all'assistente, visualizza le anteprime e trasforma un replay in un video grazie a **22 strumenti** accessibili tramite il Model Context Protocol.
 
@@ -189,6 +189,7 @@ flashback-mcp-server.mjs  Server autonomo pronto all'uso
 mcp-server/server.mjs    Sorgente del server
 mcp-server/tools.json    Catalogo completo e schemi dei 22 strumenti
 scripts/                 Script per generare il file autonomo
+mod/                     JAR della mod, temporaneamente, fino all'approvazione su Modrinth
 README.md                English guide
 README.it.md             Guida in italiano
 ```
