@@ -18,7 +18,7 @@ Controlla i replay, componi inquadrature, modifica i keyframe ed esporta video d
 </div>
 
 > [!NOTE]
-> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per tutte le versioni di Minecraft supportate dalla cartella [`mod`](mod) di questo repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
+> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per tutte le versioni di Minecraft supportate dalla cartella [`mod`](mod) di questo repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar) · [26.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.4.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
 
 Flashback MCP collega un assistente AI a [Flashback](https://modrinth.com/mod/flashback), l'editor di replay di Minecraft. Descrivi l'inquadratura che vuoi ottenere, controlla la timeline insieme all'assistente, visualizza le anteprime e trasforma un replay in un video grazie a **22 strumenti** accessibili tramite il Model Context Protocol.
 
@@ -54,7 +54,7 @@ L'assistente richiama gli strumenti; Minecraft e Flashback eseguono le modifiche
 | --- | --- |
 | Minecraft | Qualsiasi versione per cui esiste Flashback: vedi [Versioni supportate](#versioni-supportate) |
 | Java | **21+** per Minecraft 1.21.x, **25+** per Minecraft 26.x |
-| Fabric Loader | **0.15.10+** per Minecraft 1.21.x, **0.19.0+** per Minecraft 26.x |
+| Fabric Loader | **0.15.10+** per Minecraft 1.21.x, **0.19.0+** per Minecraft 26.1 – 26.3, **0.20.0+** per Minecraft 26.4 |
 | Flashback | La versione indicata qui sotto per il tuo Minecraft; installa le dipendenze richieste, inclusa Fabric API |
 | Mod Flashback MCP | **1.0.0**, il JAR per la tua versione di Minecraft, da [Modrinth](https://modrinth.com/mod/flashbackmcp) |
 | Node.js | **18+**; usa una versione ancora supportata da [nodejs.org](https://nodejs.org/) |
@@ -77,6 +77,7 @@ Ogni versione di Minecraft ha il suo JAR della mod. Il server è lo stesso per t
 | 26.1 – 26.1.2 | `flashback-mcp-1.0.0+mc26.1.2.jar` | 0.43.3 o successiva | 25 |
 | 26.2 | `flashback-mcp-1.0.0+mc26.2.jar` | 0.43.3 o successiva | 25 |
 | 26.3 | `flashback-mcp-1.0.0+mc26.3.jar` | 0.43.4 o successiva | 25 |
+| 26.4 | `flashback-mcp-1.0.0+mc26.4.jar` | 0.50.0 o successiva | 25 |
 
 I 22 strumenti sono gli stessi su ogni versione. Flashback 0.39 (Minecraft 1.21.x) non ha le proiezioni ORTHOGRAPHIC, CUBE_MAP ed EQUIRECTANGULAR, le sequenze EXR e le mappe di profondità: se le chiedi, ricevi un errore chiaro.
 
