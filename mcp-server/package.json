@@ -1,6 +1,6 @@
 {
   "name": "flashback-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local MCP server for controlling Flashback from compatible AI clients",
   "license": "UNLICENSED",
   "author": "Jepez",

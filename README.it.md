@@ -6,7 +6,7 @@
 
 Controlla i replay, componi inquadrature, modifica i keyframe ed esporta video dal tuo client AI locale compatibile con MCP.
 
-[![Versione](https://img.shields.io/badge/versione-1.0.0-7c3aed)](https://github.com/Jepez00/FlashbackMCP/releases/tag/v1.0.0)
+[![Versione](https://img.shields.io/badge/versione-1.0.1-7c3aed)](https://github.com/Jepez00/FlashbackMCP/releases/tag/v1.0.1)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Licenza: Tutti i diritti riservati](https://img.shields.io/badge/licenza-Tutti%20i%20diritti%20riservati-red)](LICENSE)
 [![Modrinth](https://img.shields.io/badge/mod-Modrinth-1bd96a?logo=modrinth)](https://modrinth.com/mod/flashbackmcp)
@@ -18,7 +18,7 @@ Controlla i replay, componi inquadrature, modifica i keyframe ed esporta video d
 </div>
 
 > [!NOTE]
-> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per tutte le versioni di Minecraft supportate dalla cartella [`mod`](mod) di questo repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.3.jar) · [26.4 – 26.4.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.0%2Bmc26.4.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
+> **La mod Flashback MCP è in attesa di approvazione su Modrinth.** Finché non viene approvata, puoi scaricare temporaneamente la mod per tutte le versioni di Minecraft supportate dalla cartella [`mod`](mod) di questo repository: [1.21 – 1.21.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.1.jar) · [1.21.4](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.4.jar) · [1.21.5](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.5.jar) · [1.21.6 – 1.21.8](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.8.jar) · [1.21.9 – 1.21.10](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.10.jar) · [1.21.11](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc1.21.11.jar) · [26.1 – 26.1.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc26.1.2.jar) · [26.2](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc26.2.jar) · [26.3](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc26.3.jar) · [26.4 – 26.4.1](https://github.com/Jepez00/FlashbackMCP/raw/main/mod/flashback-mcp-1.0.1%2Bmc26.4.jar). Fino ad allora i link a Modrinth in questa pagina potrebbero non funzionare.
 
 Flashback MCP collega un assistente AI a [Flashback](https://modrinth.com/mod/flashback), l'editor di replay di Minecraft. Descrivi l'inquadratura che vuoi ottenere, controlla la timeline insieme all'assistente, visualizza le anteprime e trasforma un replay in un video grazie a **22 strumenti** accessibili tramite il Model Context Protocol.
 
@@ -56,7 +56,7 @@ L'assistente richiama gli strumenti; Minecraft e Flashback eseguono le modifiche
 | Java | **21+** per Minecraft 1.21.x, **25+** per Minecraft 26.x |
 | Fabric Loader | **0.15.10+** per Minecraft 1.21.x, **0.19.0+** per Minecraft 26.1 – 26.3, **0.20.0+** per Minecraft 26.4 – 26.4.1 |
 | Flashback | La versione indicata qui sotto per il tuo Minecraft; installa le dipendenze richieste, inclusa Fabric API |
-| Mod Flashback MCP | **1.0.0**, il JAR per la tua versione di Minecraft, da [Modrinth](https://modrinth.com/mod/flashbackmcp) |
+| Mod Flashback MCP | **1.0.1**, il JAR per la tua versione di Minecraft, da [Modrinth](https://modrinth.com/mod/flashbackmcp) |
 | Node.js | **18+**; usa una versione ancora supportata da [nodejs.org](https://nodejs.org/) |
 | Client AI | Un client locale capace di avviare un server MCP tramite **stdio** |
 
@@ -68,16 +68,16 @@ Ogni versione di Minecraft ha il suo JAR della mod. Il server è lo stesso per t
 
 | Minecraft | JAR della mod | Flashback | Java |
 | --- | --- | --- | --- |
-| 1.21 – 1.21.1 | `flashback-mcp-1.0.0+mc1.21.1.jar` | 0.39.10 o successiva | 21 |
-| 1.21.4 | `flashback-mcp-1.0.0+mc1.21.4.jar` | 0.39.10 o successiva | 21 |
-| 1.21.5 | `flashback-mcp-1.0.0+mc1.21.5.jar` | 0.39.10 o successiva | 21 |
-| 1.21.6 – 1.21.8 | `flashback-mcp-1.0.0+mc1.21.8.jar` | 0.39.10 o successiva | 21 |
-| 1.21.9 – 1.21.10 | `flashback-mcp-1.0.0+mc1.21.10.jar` | 0.39.10 o successiva | 21 |
-| 1.21.11 | `flashback-mcp-1.0.0+mc1.21.11.jar` | 0.39.10 o successiva | 21 |
-| 26.1 – 26.1.2 | `flashback-mcp-1.0.0+mc26.1.2.jar` | 0.43.3 o successiva | 25 |
-| 26.2 | `flashback-mcp-1.0.0+mc26.2.jar` | 0.43.3 o successiva | 25 |
-| 26.3 | `flashback-mcp-1.0.0+mc26.3.jar` | 0.43.4 o successiva | 25 |
-| 26.4 – 26.4.1 | `flashback-mcp-1.0.0+mc26.4.jar` | 0.50.0 o successiva | 25 |
+| 1.21 – 1.21.1 | `flashback-mcp-1.0.1+mc1.21.1.jar` | 0.39.10 o successiva | 21 |
+| 1.21.4 | `flashback-mcp-1.0.1+mc1.21.4.jar` | 0.39.10 o successiva | 21 |
+| 1.21.5 | `flashback-mcp-1.0.1+mc1.21.5.jar` | 0.39.10 o successiva | 21 |
+| 1.21.6 – 1.21.8 | `flashback-mcp-1.0.1+mc1.21.8.jar` | 0.39.10 o successiva | 21 |
+| 1.21.9 – 1.21.10 | `flashback-mcp-1.0.1+mc1.21.10.jar` | 0.39.10 o successiva | 21 |
+| 1.21.11 | `flashback-mcp-1.0.1+mc1.21.11.jar` | 0.39.10 o successiva | 21 |
+| 26.1 – 26.1.2 | `flashback-mcp-1.0.1+mc26.1.2.jar` | 0.43.3 o successiva | 25 |
+| 26.2 | `flashback-mcp-1.0.1+mc26.2.jar` | 0.43.3 o successiva | 25 |
+| 26.3 | `flashback-mcp-1.0.1+mc26.3.jar` | 0.43.4 o successiva | 25 |
+| 26.4 – 26.4.1 | `flashback-mcp-1.0.1+mc26.4.jar` | 0.50.0 o successiva | 25 |
 
 I 22 strumenti sono gli stessi su ogni versione. Flashback 0.39 (Minecraft 1.21.x) non ha le proiezioni ORTHOGRAPHIC, CUBE_MAP ed EQUIRECTANGULAR, le sequenze EXR e le mappe di profondità: se le chiedi, ricevi un errore chiaro.
 
@@ -89,9 +89,11 @@ Su Minecraft 26.4.1 usa la versione di Flashback per 26.4, se su Modrinth non ce
 
 1. Apri la cartella `mods` del profilo Minecraft che utilizzi davvero.
 2. Installa Fabric, Flashback e le dipendenze indicate nelle rispettive pagine di download per la tua versione di Minecraft.
-3. Scarica **Flashback MCP 1.0.0** per la tua versione di Minecraft da [Modrinth](https://modrinth.com/mod/flashbackmcp) e inserisci il JAR indicato nella [tabella qui sopra](#versioni-supportate) nella cartella `mods` del profilo. Sostituisci eventuali vecchi JAR di Flashback MCP per evitare duplicati.
+3. Scarica **Flashback MCP 1.0.1** per la tua versione di Minecraft da [Modrinth](https://modrinth.com/mod/flashbackmcp) e inserisci il JAR indicato nella [tabella qui sopra](#versioni-supportate) nella cartella `mods` del profilo. Sostituisci eventuali vecchi JAR di Flashback MCP per evitare duplicati.
 
 Il file `.jar` va nella cartella `mods` di Minecraft. Il server `.mjs` descritto di seguito va in una cartella separata e permanente del computer.
+
+**Se aggiorni dalla 1.0.0:** sostituisci il JAR in `mods` e riavvia Minecraft. Nel server è cambiato solo il numero di versione, quindi il file che hai già continua a funzionare.
 
 ### 2. Scarica il server MCP
 
@@ -157,7 +159,7 @@ Per Codex, il TOML generato imposta anche `tool_timeout_sec = 1200`: aggiungilo 
 3. Riavvia o riconnetti il client AI e abilita/autorizza il server quando richiesto dal client.
 4. Chiedi: **«Chiama `flashback_status` e dimmi se Minecraft è collegato.»**
 
-Se la chiamata riesce, ricevi lo stato del gioco, per esempio `menu`, `in_world`, `replay` o `exporting`. Apri un replay prima di utilizzare gli strumenti per timeline e camera. Per screenshot ed esportazione video passa alla **modalità finestra con F11**.
+Se la chiamata riesce, ricevi lo stato del gioco, per esempio `menu`, `in_world`, `replay` o `exporting`. Apri un replay prima di utilizzare gli strumenti per timeline e camera. Per screenshot ed esportazione video passa alla **modalità finestra con F11**; poi la finestra può restare dietro le altre o ridotta a icona.
 
 ## Come funziona il collegamento
 
@@ -182,6 +184,7 @@ Questa release fornisce un **server stdio locale**, non un endpoint MCP HTTP pub
 | Token rifiutato dopo il riavvio di Minecraft | Ripeti la chiamata: il server legge i dati aggiornati della connessione a ogni richiesta. |
 | Un messaggio chiede di rimuovere le impostazioni remote | Rimuovi `FLASHBACK_MCP_URL` e `FLASHBACK_MCP_TOKEN`: il collegamento viene rilevato automaticamente. |
 | Screenshot o esportazione falliscono a schermo intero | Premi **F11** per passare alla modalità finestra. |
+| Screenshot o video neri, o un'esportazione che non parte, con Minecraft in secondo piano | Aggiorna la mod alla 1.0.1: le catture funzionano dietro altre finestre e con il gioco ridotto a icona, anche con Dynamic FPS installata. Con la 1.0.0 tieni la finestra di Minecraft in primo piano durante la cattura. |
 | Un'operazione lunga va in timeout | Aumenta il timeout del client, se disponibile. Per esportare usa `wait: false` e controlla `flashback_status` fino alla fine del rendering. |
 | Eseguendo `node server.mjs` non succede nulla | Senza argomenti il server attende messaggi MCP su stdin. È normale: solitamente lo avvia il client AI. |
 

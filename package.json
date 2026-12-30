@@ -1,6 +1,6 @@
 {
   "name": "flashback-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Control Minecraft Flashback replays, camera paths, keyframes and video exports from local MCP-compatible AI clients.",
   "private": true,
   "type": "module",

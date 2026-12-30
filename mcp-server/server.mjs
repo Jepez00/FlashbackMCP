@@ -15,7 +15,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
-const SERVER_VERSION = '1.0.0';
+const SERVER_VERSION = '1.0.1';
 // Only advertise revisions implemented by this tools-only, initialize-based server.
 // Newer clients can negotiate a supported revision instead of receiving a false echo.
 const PROTOCOL_VERSIONS = ['2024-11-05', '2025-03-26', '2025-06-18', '2025-11-25'];

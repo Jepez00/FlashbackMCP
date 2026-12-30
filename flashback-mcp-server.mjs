@@ -6,11 +6,24 @@ Copyright (c) 2026 Jepez. All Rights Reserved.
 This software, its source code and its documentation (the "Software") are the
 exclusive property of the copyright holder.
 
-You may download the Software from its official distribution channels and use
-it for personal purposes. No other right is granted: without prior written
-permission from the copyright holder you may not copy, modify, merge, publish,
-redistribute, sublicense, sell or create derivative works of the Software, in
-whole or in part.
+You may download the Software free of charge from its official distribution
+channels and use it for any purpose, personal or commercial. This includes
+making videos, streams, images and other content with it and publishing or
+monetizing that content anywhere, for example on YouTube, Twitch or TikTok,
+in sponsored content or in work for clients. You do not need to ask for
+permission or pay any fee; credit is welcome but not required. For the
+purposes of this license, content you create with the Software is not a
+derivative work of the Software, and the copyright holder claims no rights
+over it.
+
+No other right is granted: without prior written permission from the
+copyright holder you may not copy (except as needed to install and use it),
+modify, merge, publish, redistribute, sublicense, sell or create derivative
+works of the Software, in whole or in part.
+
+These terms (updated on 10 December 2026) replace all earlier versions and
+apply to every copy of the Software, including copies that contain an
+earlier license text.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -35,7 +48,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
-const SERVER_VERSION = '1.0.0';
+const SERVER_VERSION = '1.0.1';
 // Only advertise revisions implemented by this tools-only, initialize-based server.
 // Newer clients can negotiate a supported revision instead of receiving a false echo.
 const PROTOCOL_VERSIONS = ['2024-11-05', '2025-03-26', '2025-06-18', '2025-11-25'];
